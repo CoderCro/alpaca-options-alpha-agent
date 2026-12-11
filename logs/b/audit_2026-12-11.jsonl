@@ -5,3 +5,4 @@
 {"timestamp": "2026-12-11T17:53:55.410645+00:00", "event_type": "gate_result", "gate": "risk_cap", "allowed": false, "reason": "$3,335 exceeds the 3.0% per-trade cap ($2,617)", "symbol": "META270108C00685000"}
 {"timestamp": "2026-12-11T17:54:03.137576+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $1,715 would exceed the 25.0% aggregate-risk cap ($21,812)", "symbol": "DIS270108C00133000"}
 {"timestamp": "2026-12-11T17:54:09.697899+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $686 would exceed the 25.0% aggregate-risk cap ($21,813)", "symbol": "DIS270108C00133000"}
+{"timestamp": "2026-12-11T18:14:53.825718+00:00", "event_type": "gate_result", "gate": "risk_cap", "allowed": false, "reason": "$3,280 exceeds the 3.0% per-trade cap ($2,619)", "symbol": "META270108C00685000"}
