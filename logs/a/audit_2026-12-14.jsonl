@@ -34,3 +34,12 @@
 {"timestamp": "2026-12-14T16:03:51.232434+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "META270108C00675000"}
 {"timestamp": "2026-12-14T16:04:04.861661+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "PG270108C00172500"}
 {"timestamp": "2026-12-14T16:04:23.442469+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "V270108C00430000"}
+{"timestamp": "2026-12-14T16:23:23.310057+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "AMZN270108C00255000"}
+{"timestamp": "2026-12-14T16:23:32.536996+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "AVGO270108C00360000"}
+{"timestamp": "2026-12-14T16:23:48.004932+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "DIS270108C00133000"}
+{"timestamp": "2026-12-14T16:24:00.468942+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "HD270108C00345000"}
+{"timestamp": "2026-12-14T16:24:20.808488+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "LLY270108C01375000"}
+{"timestamp": "2026-12-14T16:24:30.850754+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "MA270108C00660000"}
+{"timestamp": "2026-12-14T16:24:44.097592+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "META270108C00680000"}
+{"timestamp": "2026-12-14T16:24:57.188279+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "PG270108C00175000"}
+{"timestamp": "2026-12-14T16:25:16.737895+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "V270108C00430000"}
