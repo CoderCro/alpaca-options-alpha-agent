@@ -1,2 +1,3 @@
 {"timestamp": "2026-12-16T16:57:48.152988+00:00", "event_type": "gate_result", "gate": "risk_cap", "allowed": false, "reason": "$3,000 exceeds the 3.0% per-trade cap ($2,574)", "symbol": "META270108C00670000"}
 {"timestamp": "2026-12-16T16:57:52.158816+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $2,050 would exceed the 25.0% aggregate-risk cap ($21,448)", "symbol": "AVGO270108C00355000"}
+{"timestamp": "2026-12-16T17:20:26.461178+00:00", "event_type": "gate_result", "gate": "risk_cap", "allowed": false, "reason": "$3,150 exceeds the 3.0% per-trade cap ($2,575)", "symbol": "META270108C00665000"}
