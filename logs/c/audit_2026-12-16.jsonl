@@ -52,3 +52,5 @@
 {"timestamp": "2026-12-16T19:46:41.046158+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,137 would exceed the 25.0% aggregate-risk cap ($24,829)", "symbol": "NVDA"}
 {"timestamp": "2026-12-16T19:53:51.333540+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "NVDA261218P00122000"}
 {"timestamp": "2026-12-16T19:53:51.334606+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,406 would exceed the 25.0% aggregate-risk cap ($24,830)", "symbol": "NVDA"}
+{"timestamp": "2026-12-16T19:57:27.986464+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "NVDA261218P00122000"}
+{"timestamp": "2026-12-16T19:57:27.987471+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,523 would exceed the 25.0% aggregate-risk cap ($24,834)", "symbol": "NVDA"}
