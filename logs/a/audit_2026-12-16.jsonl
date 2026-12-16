@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-16T15:01:06.286142+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "AVGO270108C00360000"}
+{"timestamp": "2026-12-16T15:01:23.557211+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "DIS270108C00126000"}
+{"timestamp": "2026-12-16T15:01:55.542138+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "META270108C00665000"}
+{"timestamp": "2026-12-16T15:02:11.161700+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "PG270108C00172500"}
