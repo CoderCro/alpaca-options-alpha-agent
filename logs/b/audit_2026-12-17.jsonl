@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-17T16:33:31.360076+00:00", "event_type": "gate_result", "gate": "risk_cap", "allowed": false, "reason": "$5,660 exceeds the 3.0% per-trade cap ($2,670)", "symbol": "META270108C00705000"}
+{"timestamp": "2026-12-17T16:33:35.734977+00:00", "event_type": "gate_result", "gate": "risk_cap", "allowed": false, "reason": "$3,810 exceeds the 3.0% per-trade cap ($2,670)", "symbol": "AVGO270108C00380000"}
