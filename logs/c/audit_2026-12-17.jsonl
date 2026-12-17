@@ -97,3 +97,6 @@
 {"timestamp": "2026-12-17T19:03:11.085670+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,749 would exceed the 25.0% aggregate-risk cap ($24,867)", "symbol": "ETH"}
 {"timestamp": "2026-12-17T19:03:31.313304+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "NVDA261218P00136000"}
 {"timestamp": "2026-12-17T19:03:31.313824+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,494 would exceed the 25.0% aggregate-risk cap ($24,868)", "symbol": "NVDA"}
+{"timestamp": "2026-12-17T19:06:50.152633+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "ETH261218P00014000"}
+{"timestamp": "2026-12-17T19:06:50.154064+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,636 would exceed the 25.0% aggregate-risk cap ($24,870)", "symbol": "ETH"}
+{"timestamp": "2026-12-17T19:07:10.088761+00:00", "event_type": "gate_result", "gate": "not_in_shortlist", "allowed": false, "reason": "'NVDA261218P00137000' does not match get_vol_edge_signal's current candidate for NVDA ('NVDA261218P00136000') -- call get_vol_edge_signal first and use its result", "symbol": "NVDA261218P00137000"}
