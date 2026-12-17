@@ -118,3 +118,7 @@
 {"timestamp": "2026-12-17T19:25:58.951673+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,230 would exceed the 25.0% aggregate-risk cap ($24,889)", "symbol": "NVDA"}
 {"timestamp": "2026-12-17T19:29:17.525968+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "ETH261218P00014000"}
 {"timestamp": "2026-12-17T19:29:17.527321+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,557 would exceed the 25.0% aggregate-risk cap ($24,886)", "symbol": "ETH"}
+{"timestamp": "2026-12-17T19:35:10.193964+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "ETH261218P00014000"}
+{"timestamp": "2026-12-17T19:35:10.195271+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,781 would exceed the 25.0% aggregate-risk cap ($24,884)", "symbol": "ETH"}
+{"timestamp": "2026-12-17T19:35:30.483244+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "NVDA261218P00136000"}
+{"timestamp": "2026-12-17T19:35:30.484212+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,365 would exceed the 25.0% aggregate-risk cap ($24,884)", "symbol": "NVDA"}
