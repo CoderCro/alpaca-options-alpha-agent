@@ -139,3 +139,5 @@
 {"timestamp": "2026-12-21T18:15:29.068204+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,404 would exceed the 25.0% aggregate-risk cap ($25,045)", "symbol": "BAC"}
 {"timestamp": "2026-12-21T18:15:48.105154+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "XOM261224P00152500"}
 {"timestamp": "2026-12-21T18:15:48.106176+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,290 would exceed the 25.0% aggregate-risk cap ($25,045)", "symbol": "XOM"}
+{"timestamp": "2026-12-21T18:19:13.504323+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "XOM261224P00152500"}
+{"timestamp": "2026-12-21T18:19:13.505803+00:00", "event_type": "gate_result", "gate": "risk_cap", "allowed": false, "reason": "$6,068 exceeds the 6.0% per-trade cap ($6,012)", "symbol": "XOM"}
