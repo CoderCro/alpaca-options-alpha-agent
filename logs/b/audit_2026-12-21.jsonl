@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-21T20:24:03.101836+00:00", "event_type": "gate_result", "gate": "risk_cap", "allowed": false, "reason": "$2,735 exceeds the 3.0% per-trade cap ($2,711)", "symbol": "META270115C00722500"}
+{"timestamp": "2026-12-21T20:24:07.557923+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $1,375 would exceed the 25.0% aggregate-risk cap ($22,593)", "symbol": "MSFT270115P00460000"}
+{"timestamp": "2026-12-21T20:24:09.980880+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $87 would exceed the 25.0% aggregate-risk cap ($22,592)", "symbol": "XOM261224P00155000"}
+{"timestamp": "2026-12-21T20:24:31.671849+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $2,620 would exceed the 25.0% aggregate-risk cap ($22,588)", "symbol": "META270115C00725000"}
+{"timestamp": "2026-12-21T20:24:33.488812+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $17 would exceed the 25.0% aggregate-risk cap ($22,588)", "symbol": "BAC261224P00046500"}
+{"timestamp": "2026-12-21T20:24:36.391203+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $330 would exceed the 25.0% aggregate-risk cap ($22,588)", "symbol": "DIS270115C00131000"}
