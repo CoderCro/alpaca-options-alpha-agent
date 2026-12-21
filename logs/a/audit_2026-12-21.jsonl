@@ -1,0 +1,11 @@
+{"timestamp": "2026-12-21T15:00:46.770421+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "AMZN270115P00270000"}
+{"timestamp": "2026-12-21T15:01:00.913696+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "AVGO270115C00392500"}
+{"timestamp": "2026-12-21T15:01:19.609504+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "DIS270115C00129000"}
+{"timestamp": "2026-12-21T15:01:33.300210+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "GOOGL270115C00295000"}
+{"timestamp": "2026-12-21T15:01:55.452864+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "MA270115C00657500"}
+{"timestamp": "2026-12-21T15:02:09.770186+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "META270115C00735000"}
+{"timestamp": "2026-12-21T15:02:29.878730+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "NFLX270115C00063000"}
+{"timestamp": "2026-12-21T15:02:42.488970+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "PG270115C00175000"}
+{"timestamp": "2026-12-21T15:03:03.288941+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "QQQ270115C00674000"}
+{"timestamp": "2026-12-21T15:03:20.062808+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "TSLA270115C00395000"}
+{"timestamp": "2026-12-21T15:03:31.593370+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "V270115C00430000"}
