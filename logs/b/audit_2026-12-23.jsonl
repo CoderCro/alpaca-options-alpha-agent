@@ -1,1 +1,2 @@
 {"timestamp": "2026-12-23T20:19:02.089950+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $2,535 would exceed the 25.0% aggregate-risk cap ($22,615)", "symbol": "META270115C00730000"}
+{"timestamp": "2026-12-23T23:48:53.004494+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $1,475 would exceed the 25.0% aggregate-risk cap ($22,687)", "symbol": "DIS270115C00135000"}
