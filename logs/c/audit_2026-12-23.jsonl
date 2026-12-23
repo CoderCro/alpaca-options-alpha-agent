@@ -43,3 +43,7 @@
 {"timestamp": "2026-12-23T16:42:15.597048+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,162 would exceed the 25.0% aggregate-risk cap ($25,178)", "symbol": "NVDA"}
 {"timestamp": "2026-12-23T16:42:23.965591+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "XOM261224P00157500"}
 {"timestamp": "2026-12-23T16:42:23.966453+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,585 would exceed the 25.0% aggregate-risk cap ($25,179)", "symbol": "XOM"}
+{"timestamp": "2026-12-23T16:45:45.292233+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "NVDA261224P00135000"}
+{"timestamp": "2026-12-23T16:45:45.293191+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,028 would exceed the 25.0% aggregate-risk cap ($25,181)", "symbol": "NVDA"}
+{"timestamp": "2026-12-23T16:45:53.892148+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "XOM261224P00157500"}
+{"timestamp": "2026-12-23T16:45:53.893011+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,426 would exceed the 25.0% aggregate-risk cap ($25,182)", "symbol": "XOM"}
