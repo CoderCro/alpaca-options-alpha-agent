@@ -395,3 +395,11 @@
 {"timestamp": "2026-12-29T20:07:07.039623+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,317 would exceed the 25.0% aggregate-risk cap ($25,174)", "symbol": "NVDA"}
 {"timestamp": "2026-12-29T20:07:14.202866+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "XOM261231P00160000"}
 {"timestamp": "2026-12-29T20:07:14.203868+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $4,079 would exceed the 25.0% aggregate-risk cap ($25,173)", "symbol": "XOM"}
+{"timestamp": "2026-12-29T20:13:07.901183+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "BAC261231P00046500"}
+{"timestamp": "2026-12-29T20:13:07.901995+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,620 would exceed the 25.0% aggregate-risk cap ($25,172)", "symbol": "BAC"}
+{"timestamp": "2026-12-29T20:13:18.039620+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "NFLX261231P00062000"}
+{"timestamp": "2026-12-29T20:13:18.040512+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,691 would exceed the 25.0% aggregate-risk cap ($25,172)", "symbol": "NFLX"}
+{"timestamp": "2026-12-29T20:13:24.483700+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "NVDA261230P00139000"}
+{"timestamp": "2026-12-29T20:13:24.484484+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,313 would exceed the 25.0% aggregate-risk cap ($25,173)", "symbol": "NVDA"}
+{"timestamp": "2026-12-29T20:13:31.640247+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "XOM261231P00160000"}
+{"timestamp": "2026-12-29T20:13:31.641084+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $4,078 would exceed the 25.0% aggregate-risk cap ($25,172)", "symbol": "XOM"}
