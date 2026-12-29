@@ -51,3 +51,9 @@
 {"timestamp": "2026-12-29T16:28:21.717902+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "NFLX261231P00063000"}
 {"timestamp": "2026-12-29T16:28:28.249596+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "NVDA261230P00140000"}
 {"timestamp": "2026-12-29T16:28:35.354632+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "XOM261231P00160000"}
+{"timestamp": "2026-12-29T16:31:43.850928+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "BAC261231P00046500"}
+{"timestamp": "2026-12-29T16:31:43.851816+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,565 would exceed the 25.0% aggregate-risk cap ($25,175)", "symbol": "BAC"}
+{"timestamp": "2026-12-29T16:31:58.482939+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "NVDA261230P00140000"}
+{"timestamp": "2026-12-29T16:31:58.483986+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,217 would exceed the 25.0% aggregate-risk cap ($25,176)", "symbol": "NVDA"}
+{"timestamp": "2026-12-29T16:32:05.704909+00:00", "event_type": "gate_result", "gate": "none", "allowed": true, "reason": "ok", "symbol": "XOM261231P00160000"}
+{"timestamp": "2026-12-29T16:32:05.705986+00:00", "event_type": "gate_result", "gate": "aggregate_risk", "allowed": false, "reason": "adding $5,211 would exceed the 25.0% aggregate-risk cap ($25,175)", "symbol": "XOM"}
