@@ -19,3 +19,6 @@
 {"timestamp": "2026-12-30T15:37:37.513076+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "BAC261231P00046500"}
 {"timestamp": "2026-12-30T15:37:47.719520+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "NFLX261231P00061000"}
 {"timestamp": "2026-12-30T15:37:52.369283+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "NVDA261231P00136000"}
+{"timestamp": "2026-12-30T15:41:05.857937+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "BAC261231P00046500"}
+{"timestamp": "2026-12-30T15:41:16.024271+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "NFLX261231P00062000"}
+{"timestamp": "2026-12-30T15:41:20.655185+00:00", "event_type": "gate_result", "gate": "blackout", "allowed": false, "reason": "Market-open blackout (2h before/after 9:30 ET open)", "symbol": "NVDA261231P00136000"}
